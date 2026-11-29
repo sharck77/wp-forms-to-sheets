@@ -4,7 +4,6 @@ A small WordPress plugin that sends [Contact Form 7](https://wordpress.org/plugi
 
 The plugin is a public portfolio piece by [Daniel Dorunga](https://danieldorunga.ro) / TIDYROX S.R.L. It demonstrates production WordPress plugin patterns (Settings API, custom tables, WP-Cron retries, a Gutenberg block) and a signed webhook integration. Review the code before you use it on a live site. It is **not** a WordPress.org plugin (yet) and it does **not** send data to TidyRox — only to the URL you configure.
 
-[![CI](https://github.com/sharck77/wp-forms-to-sheets/actions/workflows/ci.yml/badge.svg)](https://github.com/sharck77/wp-forms-to-sheets/actions/workflows/ci.yml)
 
 **Try it in WordPress Playground (no install):**
 [Launch the demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/sharck77/wp-forms-to-sheets/main/blueprint.json)
@@ -119,6 +118,8 @@ composer phpcs
 ```
 
 `includes/class-ftsw-crypto.php` has no WordPress dependency so the hash, signature, and backoff helpers can be tested with plain `php`.
+
+A sample GitHub Actions workflow lives at [`docs/github-actions-ci.yml`](docs/github-actions-ci.yml). The token used to publish this repository could not push files under `.github/workflows/` (missing `workflow` scope); copy that file there if you want CI on GitHub.
 
 A Playground-compatible `blueprint.json` is in the repository root. After you push to `main`, this URL boots a disposable site:
 
