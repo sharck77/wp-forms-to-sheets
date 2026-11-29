@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<ruleset name="Forms to Sheets Webhook">
+	<description>WordPress coding standard for TidyRox Forms to Sheets.</description>
+	<file>.</file>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/tests/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg name="basepath" value="."/>
+	<arg value="s"/>
+	<rule ref="WordPress">
+		<exclude name="WordPress.Files.FileName"/>
+	</rule>
+	<!-- The plugin prefix is ftsw_ / FTSW_ / forms-to-sheets-webhook. -->
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="ftsw"/>
+				<element value="FTSW"/>
+				<element value="forms_to_sheets_webhook"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>

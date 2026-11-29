@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ftsw/status-widget",
+  "title": "Forms to Sheets Status",
+  "category": "widgets",
+  "icon": "cloud-saved",
+  "description": "Shows aggregate delivery counts for the Forms to Sheets webhook (no personal data).",
+  "keywords": [ "forms", "sheets", "webhook", "status" ],
+  "textdomain": "forms-to-sheets-webhook",
+  "attributes": {
+    "days": {
+      "type": "number",
+      "default": 7
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [ "wide", "left", "right" ]
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}
