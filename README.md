@@ -6,7 +6,7 @@ The plugin is a public portfolio piece by [Daniel Dorunga](https://danieldorunga
 
 
 **Try it in WordPress Playground (no install):**
-[Launch the demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/sharck77/wp-forms-to-sheets/main/blueprint.json)
+[Launch the demo](https://playground.wordpress.net/?blueprint-url=https://cdn.jsdelivr.net/gh/sharck77/wp-forms-to-sheets@main/blueprint.json)
 
 You will land on **Settings → Forms to Sheets**, already logged in as admin. Contact Form 7 and a demo contact page (`/contact-demo/`) are included. Add your own webhook URL and shared secret to deliver submissions.
 
@@ -124,7 +124,7 @@ A sample GitHub Actions workflow lives at [`docs/github-actions-ci.yml`](docs/gi
 A Playground-compatible `blueprint.json` is in the repository root. After you push to `main`, this URL boots a disposable site:
 
 ```
-https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/sharck77/wp-forms-to-sheets/main/blueprint.json
+https://playground.wordpress.net/?blueprint-url=https://cdn.jsdelivr.net/gh/sharck77/wp-forms-to-sheets@main/blueprint.json
 ```
 
 ## License
